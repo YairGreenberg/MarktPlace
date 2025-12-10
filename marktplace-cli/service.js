@@ -46,3 +46,13 @@ export function filterCategory(category1)
     console.log(sorted);
     
 }
+
+export function sumAllPrice()
+{
+    return products.reduce((sum,product)=> sum + product.price, 0)
+
+}
+
+
+
+

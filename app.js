@@ -1,4 +1,5 @@
-import { addProduct,editPrice,showByPriceOrder ,removeProduct ,showProductDetails,filterCategory} from "./marktplace-cli/service.js";
+import { addProduct,editPrice,showByPriceOrder ,sumAllPrice,
+    removeProduct ,showProductDetails,filterCategory} from "./marktplace-cli/service.js";
 import readlineSync from "readline-sync";
 
 
@@ -11,6 +12,7 @@ function menu(){
                     4. Show full product details (by ID)
                     5. Delete product (sold/not relevant)
                     6. Filter by category
+                    7. sum all price!
                     0. Exit `);
         
 }
@@ -48,6 +50,9 @@ while(true){
         case 6:
             let input2 = readlineSync.question("What category do you want?")
             filterCategory(input2.toLowerCase())
+            break;
+        case 7:
+            console.log(sumAllPrice());
             break;
         case 0:
             bool=false;
